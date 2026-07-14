@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primaryColor">#1976D2</color>
+    <color name="primaryDarkColor">#1565C0</color>
+    <color name="accentColor">#FFC107</color>
+    <color name="cardBackground">#FFFFFF</color>
+    <color name="tableGreen">#2D5016</color>
+    <color name="chipRed">#E53935</color>
+    <color name="chipBlack">#424242</color>
+    <color name="chipGold">#FFD700</color>
+    <color name="textPrimary">#212121</color>
+    <color name="textSecondary">#757575</color>
+</resources>

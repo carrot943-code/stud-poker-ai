@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Stud Poker AI</string>
+    <string name="main_menu">메인 메뉴</string>
+    <string name="start_game">게임 시작</string>
+    <string name="view_stats">전적 보기</string>
+    <string name="settings">설정</string>
+    <string name="exit">나가기</string>
+    <string name="play">플레이</string>
+    <string name="fold">폴드</string>
+    <string name="check">체크</string>
+    <string name="call">콜</string>
+    <string name="raise">레이즈</string>
+    <string name="all_in">올인</string>
+    <string name="difficulty">난이도</string>
+    <string name="easy">쉬움</string>
+    <string name="normal">보통</string>
+    <string name="hard">어려움</string>
+    <string name="chips">칩</string>
+    <string name="win_rate">승률</string>
+    <string name="wins">승리</string>
+    <string name="losses">패배</string>
+    <string name="total_games">총 게임</string>
+    <string name="reset">초기화</string>
+    <string name="back">뒤로</string>
+    <string name="sound">음성</string>
+    <string name="brightness">밝기</string>
+</resources>
