@@ -6,7 +6,9 @@ import android.graphics.Color
 import android.graphics.Paint
 import android.util.AttributeSet
 import android.view.View
-from com.pokerai.game.Player
+import com.pokerai.game.Player
+import kotlin.math.cos
+import kotlin.math.sin
 
 /**
  * 포커 테이블 뷰
@@ -51,8 +53,8 @@ class PokerTableView(context: Context, attrs: AttributeSet? = null) : View(conte
 
         for ((index, player) in players.withIndex()) {
             val angle = (360f / playerCount) * index
-            val x = centerX + radius * kotlin.math.cos(Math.toRadians(angle.toDouble())).toFloat()
-            val y = centerY + radius * kotlin.math.sin(Math.toRadians(angle.toDouble())).toFloat()
+            val x = centerX + radius * cos(Math.toRadians(angle.toDouble())).toFloat()
+            val y = centerY + radius * sin(Math.toRadians(angle.toDouble())).toFloat()
 
             // 플레이어 원
             paint.color = if (player.isFolded) Color.GRAY else Color.BLUE

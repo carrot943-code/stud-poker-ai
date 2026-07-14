@@ -1,7 +1,7 @@
 package com.pokerai.ai
 
 import com.pokerai.game.Player
-import com.pokerai.game.Hand
+import com.pokerai.game.HandRanking
 
 /**
  * AI 플레이어 기본 클래스
@@ -33,17 +33,16 @@ abstract class AIPlayer(val difficulty: Difficulty) {
         val ranking = hand.getRanking()
 
         return when (ranking.type) {
-            Hand.getRanking().type.ROYAL_FLUSH -> 1.0
-            Hand.getRanking().type.STRAIGHT_FLUSH -> 0.95
-            Hand.getRanking().type.FOUR_OF_A_KIND -> 0.90
-            Hand.getRanking().type.FULL_HOUSE -> 0.85
-            Hand.getRanking().type.FLUSH -> 0.75
-            Hand.getRanking().type.STRAIGHT -> 0.70
-            Hand.getRanking().type.THREE_OF_A_KIND -> 0.60
-            Hand.getRanking().type.TWO_PAIR -> 0.50
-            Hand.getRanking().type.ONE_PAIR -> 0.40
-            Hand.getRanking().type.HIGH_CARD -> 0.20
-            else -> 0.0
+            HandRanking.Type.ROYAL_FLUSH -> 1.0
+            HandRanking.Type.STRAIGHT_FLUSH -> 0.95
+            HandRanking.Type.FOUR_OF_A_KIND -> 0.90
+            HandRanking.Type.FULL_HOUSE -> 0.85
+            HandRanking.Type.FLUSH -> 0.75
+            HandRanking.Type.STRAIGHT -> 0.70
+            HandRanking.Type.THREE_OF_A_KIND -> 0.60
+            HandRanking.Type.TWO_PAIR -> 0.50
+            HandRanking.Type.ONE_PAIR -> 0.40
+            HandRanking.Type.HIGH_CARD -> 0.20
         }
     }
 
